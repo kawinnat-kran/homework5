@@ -1,0 +1,115 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.chat {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background-color: #87ceeb;
+  width: 650px;
+  height: 650px;
+}
+
+.chat-title {
+  background-color: #ffa07a;
+  font-size: 8px;
+  text-align: center;
+  padding-block: 15px;
+  color: #8e45c3;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  width: 100%;
+}
+
+.chat .iconbobby {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+}
+
+.chat-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  background-color: 87ceeb;
+}
+
+.message {
+  display: flex;
+  word-wrap: break-word;
+  padding: 8px 12px;
+  max-width: 60%;
+}
+
+.chat-messages .andy {
+  background-color: #ffa07a;
+  align-self: flex-start;
+}
+
+.chat-messages .bobby {
+  background-color: #ffd700;
+  align-self: flex-end;
+}
+
+.chat-messages .andy img {
+  width: 25px;
+  height: 25px;
+  object-fit: cover;
+  margin-right: 10px;
+  border: 1px solid purple;
+  border-radius: 50%;
+  background-color: white;
+}
+
+.chat-messages .bobby img {
+  width: 25px;
+  height: 25px;
+  object-fit: cover;
+  margin-right: 10px;
+  border: 1px solid;
+  border-radius: 50%;
+  background-color: white;
+}
+
+.chat-footer {
+  display: flex;
+  align-items: center;
+  position: relative;
+  border: 2px solid;
+  width: 100%;
+  height: 35px;
+}
+
+.chat-footer input {
+  width: 100%;
+  height: 100%;
+  border: 1px solid;
+  padding: 0 10px;
+}
+
+.chat-footer button {
+  position: absolute;
+  width: 40px;
+  height: 100%;
+  right: 0;
+  cursor: pointer;
+}
+
+.chat-footer img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
